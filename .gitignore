@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Runtime data: rendered articles, drafts, sessions, usage ledger, logs.
+output/*
+!output/.gitkeep
+store/*.json
+logs/

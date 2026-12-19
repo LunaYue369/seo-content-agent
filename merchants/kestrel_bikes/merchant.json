@@ -1,0 +1,22 @@
+{
+    "merchant_id": "kestrel_bikes",
+    "store_name": "Kestrel Bike Works",
+    "website": "https://kestrelbikes.example/",
+    "slack_channel": "C0DEMOBIKE1",
+    "industry": "bicycle sales, fitting and repair",
+    "location": "Boulder, CO",
+    "phone": "(303) 555-0142",
+    "email": "hello@kestrelbikes.example",
+    "brand_color_primary": "#16302b",
+    "brand_color_accent": "#e0a43a",
+    "blog_style": "friendly expert",
+    "default_post_times": ["09:00", "13:00", "17:00"],
+    "wordpress_url": "https://kestrelbikes.example",
+    "brand_voice": {
+        "forbidden_terms": ["cheap", "bargain", "idiot-proof"]
+    },
+    "channels": ["email", "social"],
+    "eval": {
+        "budget_usd": 1.5
+    }
+}

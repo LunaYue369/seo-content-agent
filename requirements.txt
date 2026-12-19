@@ -1,0 +1,12 @@
+slack-bolt>=1.18.0
+slack-sdk>=3.27.0
+openai>=1.30.0
+# Optional second provider; any task can be routed to a Claude model.
+anthropic>=0.40.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+Pillow>=10.0.0
+apscheduler>=3.10.0
+pyyaml>=6.0
+# Parses article HTML in eval/deterministic.py with the stdlib html.parser backend.
+beautifulsoup4>=4.12.0

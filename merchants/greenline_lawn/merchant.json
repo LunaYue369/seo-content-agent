@@ -1,0 +1,14 @@
+{
+    "merchant_id": "greenline_lawn",
+    "store_name": "Greenline Lawn & Landscape",
+    "website": "https://greenlinelawn.example/",
+    "slack_channel": "C0DEMOLAWN1",
+    "industry": "lawn care and landscaping",
+    "location": "Raleigh, NC",
+    "phone": "(919) 555-0117",
+    "email": "office@greenlinelawn.example",
+    "brand_color_primary": "#1f3d2b",
+    "brand_color_accent": "#7cb342",
+    "blog_style": "professional",
+    "default_post_times": ["09:00", "13:00", "17:00"]
+}

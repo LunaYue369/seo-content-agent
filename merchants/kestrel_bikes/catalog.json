@@ -1,0 +1,56 @@
+{
+    "currency": "USD",
+    "stopwords": ["bike", "bikes", "bicycle"],
+    "products": [
+        {
+            "sku": "KB-TUNE-BASIC",
+            "name": "Basic Safety Tune",
+            "price_usd": 89.0,
+            "attributes": {
+                "includes": "brake and gear adjustment, bolt check, tire inflation, chain lube",
+                "turnaround": "same day when booked ahead"
+            },
+            "url": "https://kestrelbikes.example/services/basic-tune/"
+        },
+        {
+            "sku": "KB-TUNE-STD",
+            "name": "Standard Tune-Up",
+            "price_usd": 149.0,
+            "attributes": {
+                "includes": "everything in the basic tune plus wheel truing and drivetrain cleaning",
+                "turnaround": "two working days"
+            },
+            "url": "https://kestrelbikes.example/services/standard-tune/"
+        },
+        {
+            "sku": "KB-OVERHAUL",
+            "name": "Full Overhaul",
+            "price_usd": 249.0,
+            "attributes": {
+                "includes": "complete strip-down, bearing service, new cables and housing",
+                "turnaround": "five working days"
+            },
+            "url": "https://kestrelbikes.example/services/overhaul/"
+        },
+        {
+            "sku": "KB-EBIKE-DIAG",
+            "name": "E-Bike Diagnostics",
+            "price_usd": 60.0,
+            "attributes": {
+                "includes": "motor and battery health report, firmware update, error code check",
+                "turnaround": "while you wait"
+            },
+            "url": "https://kestrelbikes.example/services/e-bike-diagnostics/"
+        },
+        {
+            "sku": "KB-FIT-PRO",
+            "name": "Professional Bike Fitting",
+            "price_usd": 180.0,
+            "attributes": {
+                "includes": "saddle height and setback, reach, cleat setup, follow-up check",
+                "duration": "two hours"
+            },
+            "url": "https://kestrelbikes.example/services/bike-fitting/"
+        }
+    ]
+}
